@@ -1,4 +1,11 @@
 ![Domzzz Digital Products Cover](https://assets-2-prod.whop.com/public/uploads/2026-12-24/6b85ce9c-0e1a-4eaf-bca1-91de64fdfc9b/image.png)
+## 🚀 Get the Full Guide
+
+Ready to explore the complete WhatsApp Bot Setup & Troubleshooting Guide?
+
+**[👉 Get the Full Guide Here](https://domzzz-digital-products-1.whop.site)**
+
+
 # whatsapp-bot-troubleshooting-guide
 A beginner-friendly resource for understanding WhatsApp bot setup, common troubleshooting issues, and session recovery tips.
 # WhatsApp Bot Setup, Connection & Session Recovery
