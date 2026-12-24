@@ -1,4 +1,15 @@
 ![Domzzz Digital Products Cover](https://assets-2-prod.whop.com/public/uploads/2026-12-24/6b85ce9c-0e1a-4eaf-bca1-91de64fdfc9b/image.png)
+## 🆓 Free Preview: Basic Troubleshooting Tips
+
+Having trouble connecting your WhatsApp bot? Here are a few basic things to check:
+
+1. **Check your internet connection:** Make sure your device has a stable connection.
+2. **Check your WhatsApp session:** Confirm that your account is still connected and active.
+3. **Review your setup:** Make sure you've followed the correct setup process.
+4. **Check for error messages:** Take note of any error messages so you can identify the issue.
+5. **Consult the documentation:** Use the relevant troubleshooting resources for your setup.
+
+These are just a few introductory tips. The complete guide covers more detailed explanations, troubleshooting steps, and session recovery guidance.
 ## 🚀 Get the Full Guide
 
 Ready to explore the complete WhatsApp Bot Setup & Troubleshooting Guide?
